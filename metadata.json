@@ -1,0 +1,6 @@
+{
+  "name": "SwarBill — Banjo Party Billing",
+  "description": "Create, save, print, and share banjo party event bills with custom logo, setup & order amount layout, custom notes, and customer history search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
